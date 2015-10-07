@@ -15,3 +15,9 @@ EASOL has been developed using Microsoft Azure as the backend.  You can use your
 ### Apache or Nginx
 
 ### PHP
+
+### Playbooks
+
+These playbooks show common secure API access patterns to the EASOL Ed-Fi powered API Server:
+
+[https://github.com/EASOL/easol/wiki/Playbook---List-educational-organizations-(districts-and-schools)](List educational organizations)
