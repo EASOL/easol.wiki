@@ -1,0 +1,1 @@
+(c) 2015 - EASOL, an initiative of the Center for Education Innovation (CEI).  Wiki content licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
