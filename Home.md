@@ -13,7 +13,7 @@ The EASOL development team includes teachers, school leaders, data specialists a
 
 ### API Playbook
 
-* (Obtain token via OAuth)[https://github.com/EASOL/easol/wiki/API-Playbook:-Obtain-token-via-OAuth]
+* [https://github.com/EASOL/easol/wiki/API-Playbook:-Obtain-token-via-OAuth](Obtain token via OAuth)
 * List educational organizations (districts and schools)
 * List staff and staff sections
 
