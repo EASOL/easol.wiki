@@ -8,14 +8,14 @@ The EASOL development team includes teachers, school leaders, data specialists a
 
 ### EASOL Dashboard
 
-* EASOL Dashboard Installation
-* EASOL Data Ingestion
+* [EASOL Dashboard Installation](https://github.com/EASOL/easol/wiki/EASOL:--Installation)
+* [EASOL Data Ingestion](https://github.com/EASOL/easol/wiki/EASOL:--Data-Ingestion)
 
 ### API Playbook
 
-* [https://github.com/EASOL/easol/wiki/API-Playbook:-Obtain-token-via-OAuth](Obtain token via OAuth)
-* List educational organizations (districts and schools)
-* List staff and staff sections
+* [Obtain token via OAuth](https://github.com/EASOL/easol/wiki/API-Playbook:-Obtain-token-via-OAuth)
+* [List educational organizations (districts and schools)](https://github.com/EASOL/easol/wiki/API-Playbook:-List-educational-organizations-(districts-and-schools))
+* [List staff and staff-sections](https://github.com/EASOL/easol/wiki/API-Playbook:-List-staff-and-staff-sections)
 
 ## Prerequisites
 
