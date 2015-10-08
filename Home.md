@@ -21,16 +21,6 @@ The EASOL development team includes teachers, school leaders, data specialists a
 
 Presently EASOL has been developed to run on Windows environment. It can be ported to Linux environment, but no testing or verification has been completed at this point.  It is built on top of the Ed-Fi standards using Apache or Nginx, PHP 5.5, CodeIgniter, and MS SQL Server 2012.
 
-### Microsoft SQL Server 2012
-
-EASOL has been developed using Microsoft Azure as the backend.  You can use your own local instance of an SQL server instance as well. Azure provides a stable, instant and scalable database for your evaluation, testing, and deployment requirements.
-
-### Apache or Nginx
-
-### PHP
-
-### Playbooks
-
-These playbooks show common secure API access patterns to the EASOL Ed-Fi powered API Server:
-
-[https://github.com/EASOL/easol/wiki/Playbook---List-educational-organizations-(districts-and-schools)](List educational organizations)
+* Microsoft SQL Server 2012 - EASOL has been developed using Microsoft Azure as the backend.  Technology assets from the Ed-Fi Alliance (schema and API Server) are Windows based resulting in this platform selection.  Postgres support is on the backlog for implementation.  You can use your own local instance of an SQL server instance as well. Azure provides a stable, instant and scalable database for your evaluation, testing, and deployment requirements.
+* Apache 2 or Nginx 1.9
+* PHP 5.5
