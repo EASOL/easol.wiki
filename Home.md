@@ -4,6 +4,19 @@ EASOL helps teachers and school leaders bring their favorite educational technol
 
 The EASOL development team includes teachers, school leaders, data specialists and software engineers. Each element of the system is piloted in real classrooms so that we can get on-the-ground, real world feedback to inform the kind and format of educational technologies included in EASOL.
 
+## Documentation
+
+### EASOL Dashboard
+
+* EASOL Dashboard Installation
+* EASOL Data Ingestion
+
+### API Playbook
+
+* Obtain token via OAuth
+* List educational organizations (districts and schools)
+* List staff and staff sections
+
 ## Prerequisites
 
 Presently EASOL has been developed to run on Windows environment. It can be ported to Linux environment, but no testing or verification has been completed at this point.  It is built on top of the Ed-Fi standards using Apache or Nginx, PHP 5.5, CodeIgniter, and MS SQL Server 2012.
