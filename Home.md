@@ -24,3 +24,11 @@ Presently EASOL has been developed to run on Windows environment. It can be port
 * **Microsoft SQL Server 2012** - EASOL has been developed using Microsoft Azure as the backend.  Technology assets from the Ed-Fi Alliance (schema and API Server) are Windows based resulting in this platform selection.  Postgres support is on the backlog for implementation.  You can use your own local instance of an SQL server instance as well. Azure provides a stable, instant and scalable database for your evaluation, testing, and deployment requirements.
 * **Apache 2 or Nginx 1.9**
 * **PHP 5.5**
+
+## Licensing
+
+EASOL is licensed under GPL v3. This application is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program (see LICENSE.md).  If not, see <http://www.gnu.org/licenses/>.
