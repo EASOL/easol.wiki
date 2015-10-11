@@ -11,17 +11,17 @@ PHP 5.6.12
 4. httpd.conf set  `LoadModule rewrite_module` and `modules/mod_rewrite.so`
 5. httpd.conf set   `AllowOverride All` (So the .htaccess rules can be applied)
 
-## Ubuntu 
+## Ubuntu 14.04
 
-1. CodeIgniter Docker image:  https://github.com/tapsboy/docker-codeigniter
-2. Install EASOL Dashboard source to /var/www/html
-3. Follow Fabio's instructions:  http://ubuntuforums.org/showthread.php?t=1098688
-4. ```sudo apt-get install tdsodbc libmyodbc php5-odbc freetds-bin unixodbc odbcinst1debian2 odbcinst libodbc1 php5-sybase libsybdb5 freetds-common sqsh lesstif2 unixodbc-bin libodbcinstq4-1 unixodbc-dev freetds-dev libct4```
+1. Install Nginx - ```sudo apt-get install nginx```
+2. Install ODBC components ```sudo apt-get install nginx tdsodbc libmyodbc php5-odbc freetds-bin unixodbc odbcinst1debian2 odbcinst libodbc1 php5-sybase libsybdb5 freetds-common sqsh lesstif2 unixodbc-bin libodbcinstq4-1 unixodbc-dev freetds-dev libct4```
+3. Install EASOL Dashboard source to /var/www/html
+4. Follow Fabio's instructions:  http://ubuntuforums.org/showthread.php?t=1098688
 
 freetds.conf:
 ```
 [easol]
-  host = ngbivv3p2g.database.windows.net
+  host = servername.host.example.com
   tds version = 7.1
   port = 1433
 ```
