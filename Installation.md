@@ -1,16 +1,17 @@
 # Installation
 
 ## Windows 7 Environment
-Windows 7
-Apache  2.4.16
-PHP 5.6.12
+
+Tested: Windows 7, Apache  2.4.16, PHP 5.6.12
 
 1. Install SQL Server Express.
 2. Set path, for PHP session id info in config.php $config['cookie_path'] = 'c:\Apache24\sessions';
 3. httpd.conf set  `LoadModule rewrite_module` and `modules/mod_rewrite.so`
 4. httpd.conf set   `AllowOverride All` (So the .htaccess rules can be applied)
 
-## Ubuntu 14.04
+## Ubuntu 14.04 Environment
+
+Tested:  Ubuntu 14.04
 
 1. Install Nginx - ```sudo apt-get install nginx```
 2. Install ODBC components ```sudo apt-get install nginx tdsodbc libmyodbc php5-odbc freetds-bin unixodbc odbcinst1debian2 odbcinst libodbc1 php5-sybase libsybdb5 freetds-common sqsh lesstif2 unixodbc-bin libodbcinstq4-1 unixodbc-dev freetds-dev libct4```
