@@ -1,1 +1,0 @@
-[ Playbook - List educational organizations ]
