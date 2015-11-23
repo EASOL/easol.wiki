@@ -1,15 +1,14 @@
-## Test Installation
+# Installation
+
 ## Windows 7 Environment
 Windows 7
 Apache  2.4.16
 PHP 5.6.12
 
-
-1. Install SQL server Express.
-2. Make sure MS Visual to Studio 10 to Service Pack 1
-3. Set path, for PHP session id info in config.php $config['cookie_path'] = 'c:\Apache24\sessions';
-4. httpd.conf set  `LoadModule rewrite_module` and `modules/mod_rewrite.so`
-5. httpd.conf set   `AllowOverride All` (So the .htaccess rules can be applied)
+1. Install SQL Server Express.
+2. Set path, for PHP session id info in config.php $config['cookie_path'] = 'c:\Apache24\sessions';
+3. httpd.conf set  `LoadModule rewrite_module` and `modules/mod_rewrite.so`
+4. httpd.conf set   `AllowOverride All` (So the .htaccess rules can be applied)
 
 ## Ubuntu 14.04
 
